@@ -1,0 +1,30 @@
+# This repo holds ONLY documentation for the trial. Never commit the build,
+# the source, or any secrets.
+
+# Release artifact — distribute via GitHub Releases, NOT in the repo tree
+*.zip
+SmartAbacus_Release*
+
+# Secrets / per-user config — must never be committed
+config.ini
+license.key
+*.key
+agent_token
+**/pico_config/config.json
+
+# Source / build artifacts (this is a docs repo, not the source)
+*.exe
+*.pyd
+*.pyc
+*.c
+__pycache__/
+build/
+dist/
+backend/
+src/
+aixero/
+
+# OS / editor noise
+Thumbs.db
+.DS_Store
+*.log
