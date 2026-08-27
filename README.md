@@ -25,15 +25,18 @@ A single Windows executable contains everything needed for professional accounti
 ### Downloads
 
 > **Important**: Run `get_id.exe` first to get your machine code, then contact us to obtain a license file.
+> **⚠️ Do NOT download the single `OurAbacus_Server.exe` alone** — it will fail with `libintl-9.dll` missing. You must download the **full Server.zip** below (includes `pgsql/` + `static/`).
 
 | File | Size | Description |
 |------|------|-------------|
-| [OurAbacus_v1.1.1_Server.zip](https://github.com/Sigebolo/Agentic-Accounting/releases/download/v1.1.1/OurAbacus_v1.1.1_Server.zip) | 304 MB | Full application + PostgreSQL portable |
-| [OurAbacus_v1.1.1_CLI.zip](https://github.com/Sigebolo/Agentic-Accounting/releases/download/v1.1.1/OurAbacus_v1.1.1_CLI.zip) | 70 MB | CLI tools: `ourcli.exe` + `get_id.exe` |
+| [OurAbacus_v1.2.0_Server.zip](https://github.com/Sigebolo/AI_Accounting/releases/download/v1.2.0/OurAbacus_v1.2.0_Server.zip) | 232 MB (2881 entries) | **Full distribution — Recommended** · OurAbacus_Server.exe (1.16 GB) + pgsql/bin\|lib\|share + static/ · zipfile verified |
+| [OurAbacus_v1.2.0_CLI.zip](https://github.com/Sigebolo/AI_Accounting/releases/tag/v1.2.0) | — | CLI tools (`ourcli.exe` + `get_id.exe`) — see Release assets |
+
+> **Legacy:** [v1.1.1 Server.zip (304 MB, Agentic-Accounting)](https://github.com/Sigebolo/Agentic-Accounting/releases/download/v1.1.1/OurAbacus_v1.1.1_Server.zip)
 
 ### Quick Start
 
-1. **Download & Extract** — Download `OurAbacus_v1.1.1_Server.zip` and extract to any folder (e.g. `C:\OurAbacus`)
+1. **Download & Extract** — Download `OurAbacus_v1.2.0_Server.zip` and extract to any folder (e.g. `C:\OurAbacus`)
 2. **Get Machine Code** — Double-click `get_id.exe`. A window shows your Machine ID — copy it.
 3. **Request License** — Send an email with your Machine ID to [office@mengmaailabs.com](mailto:office@mengmaailabs.com?subject=License%20Request%20-%20OurAbacus). We'll reply within 24 hours with your `license.key`.
 4. **Activate** — Place the received `license.key` in the same folder as `OurAbacus_Server.exe`
@@ -110,7 +113,7 @@ Our Abacus adopts Palantir AIP's core philosophy with three key simplifications:
 
 **Option A — Use `update.bat` (recommended):**
 1. Double-click `update.bat`
-2. Drag the new `OurAbacus_v1.1.1_Server.zip` onto the window and press Enter
+2. Drag the new `OurAbacus_v1.2.0_Server.zip` onto the window and press Enter
 3. The script backs up your data, extracts the new version, and restores your data automatically
 
 **Option B — Manual upgrade:**
@@ -155,15 +158,18 @@ Our Abacus adopts Palantir AIP's core philosophy with three key simplifications:
 ### 下载
 
 > **重要提示**：请先运行 `get_id.exe` 获取机器码，联系我们获取授权文件。
+> **⚠️ 切勿只下载单文件 `OurAbacus_Server.exe`** — 缺少 `pgsql` 运行时会报 `libintl-9.dll` 丢失。必须下载下方**完整 Server.zip**（含 `pgsql/` + `static/`）。
 
 | 文件 | 大小 | 说明 |
 |------|------|------|
-| [OurAbacus_v1.1.1_Server.zip](https://github.com/Sigebolo/Agentic-Accounting/releases/download/v1.1.1/OurAbacus_v1.1.1_Server.zip) | 304 MB | 完整应用 + PostgreSQL 便携版 |
-| [OurAbacus_v1.1.1_CLI.zip](https://github.com/Sigebolo/Agentic-Accounting/releases/download/v1.1.1/OurAbacus_v1.1.1_CLI.zip) | 70 MB | CLI 工具：ourcli.exe + get_id.exe |
+| [OurAbacus_v1.2.0_Server.zip](https://github.com/Sigebolo/AI_Accounting/releases/download/v1.2.0/OurAbacus_v1.2.0_Server.zip) | 232 MB（2881 条目） | **完整分发包 — 推荐** · OurAbacus_Server.exe (1.16 GB) + pgsql/bin\|lib\|share + static/ · 已 zipfile 校验 |
+| [OurAbacus_v1.2.0_CLI.zip](https://github.com/Sigebolo/AI_Accounting/releases/tag/v1.2.0) | — | CLI 工具（ourcli.exe + get_id.exe）— 见 Release 附件 |
+
+> **旧版：** [v1.1.1 Server.zip (304 MB, Agentic-Accounting)](https://github.com/Sigebolo/Agentic-Accounting/releases/download/v1.1.1/OurAbacus_v1.1.1_Server.zip)
 
 ### 快速开始
 
-1. **下载并解压** — 下载 `OurAbacus_v1.1.1_Server.zip`，解压到任意目录（如 `C:\OurAbacus`）
+1. **下载并解压** — 下载 `OurAbacus_v1.2.0_Server.zip`，解压到任意目录（如 `C:\OurAbacus`）
 2. **获取机器码** — 双击运行 `get_id.exe`，弹窗显示你的唯一机器码，复制它。
 3. **申请授权** — 将机器码发送至 [office@mengmaailabs.com](mailto:office@mengmaailabs.com?subject=OurAbacus%20%E6%8E%88%E6%9D%83%E7%94%B3%E8%AF%B7)，我们会在 24 小时内回复 `license.key` 授权文件。
 4. **激活** — 将收到的 `license.key` 放入 `OurAbacus_Server.exe` 同一目录
@@ -235,7 +241,7 @@ Our Abacus adopts Palantir AIP's core philosophy with three key simplifications:
 
 **方式 A — 使用 `update.bat`（推荐）：**
 1. 双击 `update.bat`
-2. 将新的 `OurAbacus_v1.1.1_Server.zip` 拖入窗口，按回车
+2. 将新的 `OurAbacus_v1.2.0_Server.zip` 拖入窗口，按回车
 3. 脚本会自动备份数据、解压新版本、恢复数据
 
 **方式 B — 手动升级：**
