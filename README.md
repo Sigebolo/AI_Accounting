@@ -102,8 +102,8 @@ Our Abacus adopts Palantir AIP's core philosophy with three key simplifications:
 
 ### Documentation
 
-- [User Manual (Chinese)](README_USER.md) — 完整中文使用说明
-- [Server Installation Guide](README_SERVER.md) — English server installation & configuration
+- [User Manual (Chinese)](docs/USER_GUIDE.md) — 完整中文使用说明
+- [Server Installation Guide](docs/INSTALLATION.md) — English server installation & configuration
 
 ### Upgrading
 

@@ -12,6 +12,7 @@
 All your accounting data is stored in:
 - **`pgsql/data/`** — database (automatically preserved)
 - **`Data/`** — uploaded bank statements, PDFs, etc.
+- **`config.ini`** — your connection settings
 - **`license.key`** — your trial license
 
 New versions only replace the program files. Your data is never touched.
@@ -29,8 +30,8 @@ New versions only replace the program files. Your data is never touched.
 
 ### Step 2 — Download the new version
 
-1. Go to: https://github.com/Sigebolo/Agentic-Accounting/releases
-2. Click **`OurAbacus_v1.1.1_Server.zip`** to download.
+1. Go to: https://github.com/Sigebolo/AI_Accounting/releases
+2. Click the latest **`OurAbacus_vX.X.X_Server.zip`** (e.g. `OurAbacus_v1.2.0_Server.zip`) to download.
 3. Remember where it saved (usually `Downloads` folder).
 
 ---
@@ -91,8 +92,8 @@ New versions only replace the program files. Your data is never touched.
 
 ### 第 2 步 — 下载新版本
 
-1. 打开：https://github.com/Sigebolo/Agentic-Accounting/releases
-2. 点击 **`OurAbacus_v1.1.1_Server.zip`** 下载。
+1. 打开：https://github.com/Sigebolo/AI_Accounting/releases
+2. 点击最新的 **`OurAbacus_vX.X.X_Server.zip`**（如 `OurAbacus_v1.2.0_Server.zip`）下载。
 3. 记住保存位置（通常是"下载"文件夹）。
 
 ---
