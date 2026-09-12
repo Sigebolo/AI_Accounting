@@ -8,6 +8,8 @@
 
 [English](#english) · [中文](#中文) · [Live Demo — Free & Anonymous](https://abacus.mengmaailabs.com)
 
+> **Pricing:** $200 NZD / year for up to 40 clients (self-hosted). See **[www.mengmaailabs.com#pricing](https://www.mengmaailabs.com#pricing)** and **[MYOB vs Xero comparison](https://www.mengmaailabs.com/compare)** for the full breakdown. *This repo does not list pricing separately — website is the source of truth.*
+
 ---
 
 ## English
